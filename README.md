@@ -78,9 +78,9 @@
 
 ## 5️⃣ FAQ
 ### 5.1 battery info
-| battery capacity | battery voltage |  line  |
-| :--------------: | :-------------: | :----: |
-|      200mAh      |      4.2V       | 3 line |
+| battery capacity | battery voltage |  line  | length |
+| :--------------: | :-------------: | :----: | :----: |
+|      200mAh      |      4.2V       | 3 line |  40mm  |
 
 ![Battery](./image/Battery.png)
 
